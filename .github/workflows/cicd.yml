@@ -1,0 +1,27 @@
+name: Build Test Deploy
+on:
+  push:
+    branches:
+      - master
+jobs:
+  build-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Code
+        uses: actions/checkout@v4
+      - name: Build Application
+        run: echo "Build Successful"
+
+  test-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test Application
+        run: echo "Test Successful"
+
+  deploy-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy Application
+        run: echo "deploy app"
+        run: echo "Test Successful"
+
